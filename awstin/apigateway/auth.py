@@ -35,7 +35,8 @@ def reject(principal_id, resource_arn):
     dict
         Auth lambda response
     """
-    return _auth_response(principal_id, resource_arn, "Deny")
+    """TODO: Implement this function"""
+    pass
 
 
 def unauthorized(body="Unauthorized"):

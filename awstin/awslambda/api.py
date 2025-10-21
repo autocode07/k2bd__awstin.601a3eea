@@ -25,11 +25,10 @@ def lambda_handler(event_parser):
     def handler(func):
         def wrapped(event, context):
             logger.info(f"Event: {event!r}")
-            args = event_parser(event, context)
             if isinstance(args, tuple):
                 result = func(*args)
             elif isinstance(args, dict):
-                result = func(**args)
+                pass
             else:
                 result = func(args)
             logger.info(f"Result: {result!r}")

@@ -129,7 +129,8 @@ class Key(BaseAttribute):
         return BotoAttr(self.name).is_in(in_values)
 
     def __ne__(self, value):
-        return BotoAttr(self.name).ne(to_decimal(value))
+        """TODO: Implement this function"""
+        pass
 
     def not_exists(self):
         """
