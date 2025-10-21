@@ -21,9 +21,3 @@ def set_env(**env_vars):
                 del os.environ[key]
         else:
             os.environ[key] = value
-
-    try:
-        yield
-    finally:
-        os.environ.clear()
-        os.environ.update(old_environ)
